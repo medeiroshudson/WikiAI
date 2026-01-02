@@ -3,10 +3,10 @@ using Microsoft.Extensions.AI;
 using OllamaSharp;
 using OpenAI;
 using OpenAI.Chat;
-using WikiAI.Console.Enums;
-using WikiAI.Console.Settings;
+using WikiAI.Shared.Enums;
+using WikiAI.Shared.Settings;
 
-namespace WikiAI.Console.Factories;
+namespace WikiAI.Shared.Factories;
 
 public static class ChatClientFactory
 {

@@ -1,6 +1,10 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WikiAI.Console", "WikiAI.Console.csproj", "{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WikiAI.Shared", "src\WikiAI.Shared\WikiAI.Shared.csproj", "{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WikiAI.Console", "src\WikiAI.Console\WikiAI.Console.csproj", "{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WikiAI.API", "src\WikiAI.API\WikiAI.API.csproj", "{B2C3D4E5-F6A7-8901-BCDE-F12345678901}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -8,9 +12,17 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.Build.0 = Release|Any CPU
 		{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{08ADCBD7-77E6-4CF9-9613-9C8345423AEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678901}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678901}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678901}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C3D4E5-F6A7-8901-BCDE-F12345678901}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

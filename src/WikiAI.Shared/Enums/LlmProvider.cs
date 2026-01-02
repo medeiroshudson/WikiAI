@@ -1,4 +1,4 @@
-namespace WikiAI.Console.Enums;
+namespace WikiAI.Shared.Enums;
 
 public enum LlmProvider
 {
